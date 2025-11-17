@@ -11,6 +11,7 @@ A mobile-first MVP solution designed to help patients monitor chronic conditions
 - **Phone:** 064 030 7021
 - **GitHub:** https://github.com/Mnyamezeli
 - **Live Project Link:** https://smart-vitals.lovable.app
+- **Pitch Deck Link:** https://vitals-storyteller.lovable.app
 
 ---
 
@@ -85,4 +86,5 @@ Example request:
   "age": 45
 }
 ```
+
 # July-Cohort-2025-Final-Project.
